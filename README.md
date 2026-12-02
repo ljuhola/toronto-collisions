@@ -4,6 +4,8 @@ An independent, free web map of police-reported traffic collisions in the City o
 
 **Not official.** This project is not affiliated with, or endorsed by, the City of Toronto or the Toronto Police Service. What the numbers are and are not, and what the site sends to other services, is on the [About page](frontend/about.html).
 
+**No warranty.** The data has been checked carefully, but errors are still possible, either in the police and City source data or in how this project processes it. The site and the code are provided as is, without any warranty (see [LICENSE](LICENSE)). For official figures, see the City of Toronto and Toronto Police Service.
+
 **Live site:** https://torontocollisions.com · **Source:** https://github.com/ljuhola/toronto-collisions
 
 ## Screenshots
