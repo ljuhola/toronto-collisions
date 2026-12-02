@@ -28,11 +28,12 @@
         <div class="seg-wrap"><span class="lbl">Segment</span><div id="bin-toggle" class="seg"></div></div>
       </div>
     </header>
-    <div id="map" aria-label="Map of collisions along the selected street"></div>
+    <main id="main">
+    <div id="map" role="region" aria-label="Map of collisions along the selected street"></div>
     <div id="sheet">
       <button id="sheet-toggle" type="button" aria-expanded="true" aria-controls="sheet-body"><span class="grip"></span><span class="sr">Show or hide panel</span></button>
       <div id="sheet-body">
-        <section id="chart-wrap"><div class="chart-head"><p id="summary" class="muted small"></p><div id="chart-tools"></div></div><p id="bar-note" class="muted small" hidden></p><p id="bin-note" class="muted small"></p><div id="chart"></div></section>
+        <section id="chart-wrap" aria-label="Collisions chart"><div class="chart-head"><p id="summary" class="muted small"></p><div id="chart-tools"></div></div><p id="bar-note" class="muted small" hidden></p><p id="bin-note" class="muted small"></p><div id="chart"></div></section>
         <aside id="side">
           <section id="route-panel" aria-label="Route"></section>
           <section id="street-panel" aria-label="Street"></section>
@@ -73,6 +74,7 @@
         </aside>
       </div>
     </div>
+    </main>
   </div>
 </body>
 </html>

@@ -130,7 +130,7 @@ test('the selection is in the address (?sort=...&dir=...): it is written, kept w
 test('columns: Fatal, Injury, Property damage, Fail to remain, Total (full "collisions" names for screen readers); default sort fatal + injury; nothing says deaths', async ({ page }) => {
   await openList(page);
   expect(await page.locator('thead th.num[data-k]').evaluateAll((e) => e.map((x) => x.querySelector('button').textContent.replace(/[▲▼\s]+$/, '').trim()))).toEqual(['Fatal', 'Injury', 'Property damage', 'Fail to remain', 'Selected total']);   // fatal + injury by default: Total is not every collision
-  expect(await page.locator('thead th.num[data-k] button').evaluateAll((e) => e.map((x) => x.getAttribute('aria-label')))).toEqual(['Fatal collisions', 'Injury collisions', 'Property-damage collisions', 'Fail-to-remain collisions', 'Total of the selected severities']);
+  expect(await page.locator('thead th.num[data-k] button').evaluateAll((e) => e.map((x) => x.getAttribute('aria-label')))).toEqual(['Fatal collisions', 'Injury collisions', 'Property-damage collisions', 'Fail-to-remain collisions', 'Selected total: the sum of the selected severities']);
   expect(await page.locator('.top-sortchip').evaluateAll((e) => e.map((x) => x.textContent.trim()))).toEqual(['Fatal', 'Injury', 'Property damage', 'Fail to remain']);
   await expect(page.locator('#top-panel')).not.toContainText(/deaths|killed/i);
   await expect(page.locator('#top-cap')).toContainText('Every number is a count of collisions');
