@@ -1,0 +1,2720 @@
+{
+"rev:43.7399609,-79.3296402": {
+"place_id": 354415219,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "node",
+"osm_id": 803557637,
+"lat": "43.7398637",
+"lon": "-79.3294182",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 8.130235751883753e-05,
+"addresstype": "place",
+"name": "",
+"display_name": "Lawrence Avenue East, Victoria Village, Parkwoods-O'Connor Hills, Don Valley East, North York, Toronto, Ontario, Canada",
+"address": {
+"road": "Lawrence Avenue East",
+"neighbourhood": "Victoria Village",
+"ward": "Don Valley East",
+"city_district": "North York",
+"city": "Toronto",
+"state": "Ontario",
+"ISO3166-2-lvl4": "CA-ON",
+"country": "Canada",
+"country_code": "ca"
+},
+"boundingbox": [
+"43.7398137",
+"43.7399137",
+"-79.3294682",
+"-79.3293682"
+]
+},
+"rev:43.7236571,-79.4513062": {
+"place_id": 419404783,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "node",
+"osm_id": 13890233949,
+"lat": "43.7238900",
+"lon": "-79.4510900",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 8.130235751883753e-05,
+"addresstype": "place",
+"name": "",
+"display_name": "Highland Hill, Yorkdale-Glen Park, Eglinton\u2014Lawrence, North York, Toronto, Ontario, Canada",
+"address": {
+"road": "Highland Hill",
+"neighbourhood": "Yorkdale-Glen Park",
+"ward": "Eglinton\u2014Lawrence",
+"city_district": "North York",
+"city": "Toronto",
+"state": "Ontario",
+"ISO3166-2-lvl4": "CA-ON",
+"country": "Canada",
+"country_code": "ca"
+},
+"boundingbox": [
+"43.7238400",
+"43.7239400",
+"-79.4511400",
+"-79.4510400"
+]
+},
+"ovp:43.7236571,-79.4513062": [
+{
+"type": "way",
+"id": 19887459,
+"center": {
+"lat": 43.7256058,
+"lon": -79.4521627
+},
+"tags": {
+"addr:city": "Toronto",
+"addr:province": "ON",
+"addr:street": "Dufferin Street",
+"building": "retail",
+"building:levels": "1",
+"check_date": "2026-06-08",
+"description": "Yorkdale spans 2 million square feet and is home to 270 stores, including the country\u2019s largest collection of designer labels and luxury brands and the finest in-home decor and technology.",
+"internet_access": "wlan",
+"internet_access:fee": "no",
+"name": "Yorkdale Shopping Centre",
+"opening_hours": "Mo-Sa 10:00-21:00; Su 11:00-19:00",
+"operator": "Oxford Properties (OMERS), AIMCo",
+"shop": "mall",
+"wikidata": "Q8055633",
+"wikipedia": "en:Yorkdale Shopping Centre"
+}
+},
+{
+"type": "way",
+"id": 1567211387,
+"center": {
+"lat": 43.7236391,
+"lon": -79.44975
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+}
+],
+"rev:43.7766363,-79.2542411": {
+"place_id": 351939519,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 252976667,
+"lat": "43.7766526",
+"lon": "-79.2542303",
+"category": "highway",
+"type": "construction",
+"place_rank": 26,
+"importance": 0.05341463569085218,
+"addresstype": "construction",
+"name": "Progress Avenue",
+"display_name": "Progress Avenue, Bendale-Glen Andrew, Scarborough Centre, Scarborough, Toronto, Ontario, Canada",
+"address": {
+"road": "Progress Avenue",
+"city_block": "Bendale-Glen Andrew",
+"ward": "Scarborough Centre",
+"suburb": "Scarborough",
+"city": "Toronto",
+"state": "Ontario",
+"ISO3166-2-lvl4": "CA-ON",
+"country": "Canada",
+"country_code": "ca"
+},
+"boundingbox": [
+"43.7763382",
+"43.7766679",
+"-79.2542532",
+"-79.2535253"
+]
+},
+"ovp:43.7766363,-79.2542411": [
+{
+"type": "way",
+"id": 4934649,
+"center": {
+"lat": 43.7757873,
+"lon": -79.2540855
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"fee": "no",
+"name": "P1",
+"parking": "surface",
+"ref": "P1",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 4934650,
+"center": {
+"lat": 43.7771424,
+"lon": -79.2551304
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"fee": "no",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 4934652,
+"center": {
+"lat": 43.7763878,
+"lon": -79.2560126
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"fee": "no",
+"name": "P2",
+"parking": "surface",
+"ref": "P2",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 4934654,
+"center": {
+"lat": 43.7770572,
+"lon": -79.2585466
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 190539034,
+"center": {
+"lat": 43.7782252,
+"lon": -79.254483
+},
+"tags": {
+"access": "permissive",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 661331801,
+"center": {
+"lat": 43.7761386,
+"lon": -79.2576505
+},
+"tags": {
+"addr:city": "Toronto",
+"addr:street": "Borough Drive",
+"building": "retail",
+"check_date": "2026-05-07",
+"name": "Scarborough Town Centre",
+"note": "Opening hours extended during Christmas season",
+"opening_hours": "Mo-Sa 10:00-21:00; Su 11:00-19:00",
+"operator": "Oxford",
+"shop": "mall",
+"wheelchair": "yes",
+"wikidata": "Q3535124",
+"wikipedia": "en:Scarborough Town Centre"
+}
+}
+],
+"rev:43.6976063,-79.3363639": {
+"place_id": 351314248,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "node",
+"osm_id": 803538921,
+"lat": "43.6975284",
+"lon": "-79.3364938",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 8.130235751883753e-05,
+"addresstype": "place",
+"name": "",
+"display_name": "Airley Crescent, Old East York, Toronto\u2014Danforth, Toronto, Ontario, Canada",
+"address": {
+"road": "Airley Crescent",
+"suburb": "Old East York",
+"ward": "Toronto\u2014Danforth",
+"city": "Toronto",
+"state": "Ontario",
+"ISO3166-2-lvl4": "CA-ON",
+"country": "Canada",
+"country_code": "ca"
+},
+"boundingbox": [
+"43.6974784",
+"43.6975784",
+"-79.3365438",
+"-79.3364438"
+]
+},
+"ovp:43.6976063,-79.3363639": [],
+"rev:43.7658207,-79.2810966": {
+"place_id": 352299318,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 39210633,
+"lat": "43.7658779",
+"lon": "-79.2811086",
+"category": "highway",
+"type": "secondary",
+"place_rank": 26,
+"importance": 0.05341463569085218,
+"addresstype": "secondary",
+"name": "Ellesmere Road",
+"display_name": "Ellesmere Road, Dorset Park, Scarborough Centre, Scarborough, Toronto, Ontario, Canada",
+"address": {
+"road": "Ellesmere Road",
+"neighbourhood": "Dorset Park",
+"ward": "Scarborough Centre",
+"suburb": "Scarborough",
+"city": "Toronto",
+"state": "Ontario",
+"ISO3166-2-lvl4": "CA-ON",
+"country": "Canada",
+"country_code": "ca"
+},
+"boundingbox": [
+"43.7658610",
+"43.7658972",
+"-79.2811892",
+"-79.2810166"
+]
+},
+"rev:43.7758819,-79.3437465": {
+"place_id": 351094389,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 217563776,
+"lat": "43.7758791",
+"lon": "-79.3437459",
+"category": "highway",
+"type": "secondary",
+"place_rank": 26,
+"importance": 0.05341463569085218,
+"addresstype": "secondary",
+"name": "Sheppard Avenue East",
+"display_name": "Sheppard Avenue East, Don Valley Village, Don Valley North, North York, Toronto, Ontario, Canada",
+"address": {
+"road": "Sheppard Avenue East",
+"neighbourhood": "Don Valley Village",
+"ward": "Don Valley North",
+"city_district": "North York",
+"city": "Toronto",
+"state": "Ontario",
+"ISO3166-2-lvl4": "CA-ON",
+"country": "Canada",
+"country_code": "ca"
+},
+"boundingbox": [
+"43.7758763",
+"43.7758966",
+"-79.3437602",
+"-79.3436582"
+]
+},
+"ovp:43.7758819,-79.3437465": [
+{
+"type": "way",
+"id": 27552123,
+"center": {
+"lat": 43.7762365,
+"lon": -79.3459695
+},
+"tags": {
+"amenity": "parking",
+"building": "garage",
+"lit": "yes",
+"name": "Fairview Mall Parking",
+"note": "ttc commuter parking in upper levels",
+"park_ride": "yes",
+"parking": "multi-storey"
+}
+},
+{
+"type": "way",
+"id": 27552130,
+"center": {
+"lat": 43.7768041,
+"lon": -79.3423098
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"building": "yes",
+"fee": "no",
+"parking": "multi-storey"
+}
+},
+{
+"type": "way",
+"id": 27823015,
+"center": {
+"lat": 43.7760902,
+"lon": -79.3442766
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 108696799,
+"center": {
+"lat": 43.7762424,
+"lon": -79.3430502
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"fee": "no",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 108702664,
+"center": {
+"lat": 43.7749759,
+"lon": -79.3427794
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 108841529,
+"center": {
+"lat": 43.7760094,
+"lon": -79.345054
+},
+"tags": {
+"access": "permissive",
+"amenity": "parking",
+"fee": "no",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 108850090,
+"center": {
+"lat": 43.7769329,
+"lon": -79.3441084
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"capacity:disabled": "yes",
+"fee": "no",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 109199918,
+"center": {
+"lat": 43.7757548,
+"lon": -79.3462995
+},
+"tags": {
+"amenity": "parking",
+"name": "Fairview Mall Parking",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 662538570,
+"center": {
+"lat": 43.7777241,
+"lon": -79.3444383
+},
+"tags": {
+"addr:city": "North York",
+"addr:street": "Sheppard Avenue East",
+"building": "retail",
+"building:levels": "2",
+"name": "CF Fairview Mall",
+"old_name": "Fairview Mall",
+"opening_hours": "Mo-Fr 10:00-21:00; Sa 09:30-20:00; Su 11:00-18:00",
+"shop": "mall",
+"toilets": "yes",
+"toilets:wheelchair": "yes",
+"wheelchair": "yes",
+"wikidata": "Q5430835",
+"wikipedia": "en:Fairview Mall"
+}
+}
+],
+"rev:43.7577674,-79.3379533": {
+"place_id": 351195691,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 3979877,
+"lat": "43.7577641",
+"lon": "-79.3379525",
+"category": "highway",
+"type": "secondary",
+"place_rank": 26,
+"importance": 0.05341463569085218,
+"addresstype": "secondary",
+"name": "York Mills Road",
+"display_name": "York Mills Road, Parkway West, Parkwoods-O'Connor Hills, Don Valley East, North York, Toronto, Ontario, Canada",
+"address": {
+"road": "York Mills Road",
+"neighbourhood": "Parkway West",
+"ward": "Don Valley East",
+"city_district": "North York",
+"city": "Toronto",
+"state": "Ontario",
+"ISO3166-2-lvl4": "CA-ON",
+"country": "Canada",
+"country_code": "ca"
+},
+"boundingbox": [
+"43.7574790",
+"43.7579146",
+"-79.3394461",
+"-79.3372462"
+]
+},
+"ovp:43.7577674,-79.3379533": [
+{
+"type": "way",
+"id": 61980360,
+"center": {
+"lat": 43.7577118,
+"lon": -79.3371266
+},
+"tags": {
+"destination:street": "York Mills Road",
+"highway": "motorway_link",
+"lanes": "3",
+"maxspeed:advisory": "30",
+"oneway": "yes",
+"surface": "asphalt",
+"turn:lanes": "left|left|right"
+}
+},
+{
+"type": "way",
+"id": 191982902,
+"center": {
+"lat": 43.7575701,
+"lon": -79.3363877
+},
+"tags": {
+"destination:street": "York Mills Road",
+"highway": "motorway_link",
+"lanes": "1",
+"maxspeed:advisory": "30",
+"oneway": "yes",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 192293687,
+"center": {
+"lat": 43.756915,
+"lon": -79.3361903
+},
+"tags": {
+"destination:street": "Don Valley Parkway South",
+"highway": "motorway_link",
+"lanes": "1",
+"lit": "yes",
+"maxspeed:advisory": "30",
+"oneway": "yes",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 192293701,
+"center": {
+"lat": 43.757965,
+"lon": -79.3372639
+},
+"tags": {
+"destination:street:backward": "York Mills Road",
+"destination:street:forward": "Don Valley Parkway South",
+"highway": "motorway_link",
+"lanes": "2",
+"oneway": "no",
+"surface": "asphalt"
+}
+}
+],
+"rev:43.7688474,-79.4669165": {
+"place_id": 350949302,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 38227138,
+"lat": "43.7688907",
+"lon": "-79.4669277",
+"category": "highway",
+"type": "secondary",
+"place_rank": 26,
+"importance": 0.05341463569085218,
+"addresstype": "secondary",
+"name": "Finch Avenue West",
+"display_name": "Finch Avenue West, Bathurst Manor, York Centre, North York, Toronto, Ontario, Canada",
+"address": {
+"road": "Finch Avenue West",
+"neighbourhood": "Bathurst Manor",
+"ward": "York Centre",
+"city_district": "North York",
+"city": "Toronto",
+"state": "Ontario",
+"ISO3166-2-lvl4": "CA-ON",
+"country": "Canada",
+"country_code": "ca"
+},
+"boundingbox": [
+"43.7688780",
+"43.7689161",
+"-79.4669765",
+"-79.4668301"
+]
+},
+"ovp:43.7688474,-79.4669165": [
+{
+"type": "way",
+"id": 307511371,
+"center": {
+"lat": 43.7692832,
+"lon": -79.4686525
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 416819555,
+"center": {
+"lat": 43.7678768,
+"lon": -79.4673491
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 416819557,
+"center": {
+"lat": 43.7681825,
+"lon": -79.4688673
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 416819558,
+"center": {
+"lat": 43.7674368,
+"lon": -79.4670634
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 416819561,
+"center": {
+"lat": 43.7680532,
+"lon": -79.4679627
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 416819602,
+"center": {
+"lat": 43.7691689,
+"lon": -79.4675067
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 1416203901,
+"center": {
+"lat": 43.7683016,
+"lon": -79.4675786
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+}
+],
+"rev:43.6325128,-79.4342996": {
+"place_id": 352126503,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 15706363,
+"lat": "43.6325147",
+"lon": "-79.4342867",
+"category": "highway",
+"type": "tertiary",
+"place_rank": 26,
+"importance": 0.3002719692158251,
+"addresstype": "tertiary",
+"name": "Jameson Avenue",
+"display_name": "Jameson Avenue, South Parkdale, Parkdale\u2014High Park, Toronto, Ontario, Canada",
+"address": {
+"road": "Jameson Avenue",
+"neighbourhood": "South Parkdale",
+"city_district": "Parkdale\u2014High Park",
+"city": "Toronto",
+"state": "Ontario",
+"ISO3166-2-lvl4": "CA-ON",
+"country": "Canada",
+"country_code": "ca"
+},
+"boundingbox": [
+"43.6324853",
+"43.6326940",
+"-79.4343183",
+"-79.4342822"
+]
+},
+"ovp:43.6325128,-79.4342996": [
+{
+"type": "way",
+"id": 15706354,
+"center": {
+"lat": 43.6337788,
+"lon": -79.4360263
+},
+"tags": {
+"access:conditional": "no @ (Mo-Fr 14:00-19:00)",
+"destination:street": "Gardiner Expressway West",
+"highway": "motorway_link",
+"lanes": "1",
+"note": "survey 2019-01-03: opening/closed hours are not posted at the ramp. Access hours sourced from City publicity.",
+"oneway": "yes",
+"source:access": "https://www.toronto.ca/legdocs/mmis/2017/te/bgrd/backgroundfile-108944.pdf",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 15706356,
+"center": {
+"lat": 43.6332431,
+"lon": -79.4362867
+},
+"tags": {
+"destination:street": "Jameson Avenue;Lake Shore Boulevard",
+"highway": "motorway_link",
+"junction:ref": "149",
+"lanes": "1",
+"maxspeed:advisory": "40",
+"oneway": "yes",
+"surface": "asphalt",
+"turn:lanes": "slight_left;through"
+}
+},
+{
+"type": "way",
+"id": 15706358,
+"center": {
+"lat": 43.63215,
+"lon": -79.4319904
+},
+"tags": {
+"access:conditional": "no @ (Mo-Fr 06:00-09:00)",
+"destination:street": "Gardiner Expressway East",
+"highway": "motorway_link",
+"lanes": "1",
+"note": "Before 2024-2025 construction it was closed with a gate during rush hours Mon-Fri 6:00-9:00, odds are it still is after construction finished in October 2025, but not confirmed",
+"oneway": "yes",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 15706359,
+"center": {
+"lat": 43.6324017,
+"lon": -79.4346645
+},
+"tags": {
+"destination:street": "Jameson Avenue",
+"hgv": "no",
+"highway": "motorway_link",
+"lanes": "1",
+"oneway": "yes",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 149479416,
+"center": {
+"lat": 43.6333594,
+"lon": -79.4328178
+},
+"tags": {
+"highway": "motorway",
+"lanes": "3",
+"lit": "yes",
+"maxspeed": "90",
+"name": "Gardiner Expressway",
+"noref": "yes",
+"official_name": "Frederick G. Gardiner Expressway",
+"oneway": "yes",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 329385929,
+"center": {
+"lat": 43.6325471,
+"lon": -79.4324632
+},
+"tags": {
+"highway": "motorway",
+"lanes": "3",
+"lit": "yes",
+"maxspeed": "90",
+"name": "Gardiner Expressway",
+"noref": "yes",
+"official_name": "Frederick G. Gardiner Expressway",
+"oneway": "yes",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 329385934,
+"center": {
+"lat": 43.6321969,
+"lon": -79.4344043
+},
+"tags": {
+"destination:street": "Lake Shore Boulevard",
+"highway": "motorway_link",
+"lanes": "1",
+"maxspeed": "40",
+"oneway": "yes",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 1287656814,
+"center": {
+"lat": 43.6334961,
+"lon": -79.4360675
+},
+"tags": {
+"highway": "motorway",
+"lanes": "3",
+"lit": "yes",
+"maxspeed": "90",
+"name": "Gardiner Expressway",
+"noref": "yes",
+"official_name": "Frederick G. Gardiner Expressway",
+"oneway": "yes",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 1287656815,
+"center": {
+"lat": 43.6327913,
+"lon": -79.4342716
+},
+"tags": {
+"highway": "motorway",
+"lanes": "3",
+"lit": "yes",
+"maxspeed": "90",
+"name": "Gardiner Expressway",
+"noref": "yes",
+"official_name": "Frederick G. Gardiner Expressway",
+"oneway": "yes",
+"surface": "asphalt"
+}
+}
+],
+"rev:43.6333835,-79.4345647": {
+"place_id": 423239074,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 83301044,
+"lat": "43.6333716",
+"lon": "-79.4345660",
+"category": "highway",
+"type": "primary",
+"place_rank": 26,
+"importance": 0.05341463569085218,
+"addresstype": "primary",
+"name": "Lake Shore Boulevard West",
+"display_name": "Lake Shore Boulevard West, South Parkdale, Parkdale\u2014High Park, Toronto, Ontario, Canada",
+"address": {
+"road": "Lake Shore Boulevard West",
+"neighbourhood": "South Parkdale",
+"city_district": "Parkdale\u2014High Park",
+"city": "Toronto",
+"state": "Ontario",
+"ISO3166-2-lvl4": "CA-ON",
+"country": "Canada",
+"country_code": "ca"
+},
+"boundingbox": [
+"43.6330253",
+"43.6333744",
+"-79.4345917",
+"-79.4324310"
+]
+},
+"ovp:43.6333835,-79.4345647": [
+{
+"type": "node",
+"id": 11624962901,
+"lat": 43.6346741,
+"lon": -79.4345723,
+"tags": {
+"access": "private",
+"amenity": "parking",
+"layer": "-1",
+"parking": "underground"
+}
+},
+{
+"type": "node",
+"id": 11624962927,
+"lat": 43.6346975,
+"lon": -79.434766,
+"tags": {
+"access": "private",
+"amenity": "parking",
+"layer": "-1",
+"parking": "underground"
+}
+},
+{
+"type": "way",
+"id": 15706354,
+"center": {
+"lat": 43.6337788,
+"lon": -79.4360263
+},
+"tags": {
+"access:conditional": "no @ (Mo-Fr 14:00-19:00)",
+"destination:street": "Gardiner Expressway West",
+"highway": "motorway_link",
+"lanes": "1",
+"note": "survey 2019-01-03: opening/closed hours are not posted at the ramp. Access hours sourced from City publicity.",
+"oneway": "yes",
+"source:access": "https://www.toronto.ca/legdocs/mmis/2017/te/bgrd/backgroundfile-108944.pdf",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 15706356,
+"center": {
+"lat": 43.6332431,
+"lon": -79.4362867
+},
+"tags": {
+"destination:street": "Jameson Avenue;Lake Shore Boulevard",
+"highway": "motorway_link",
+"junction:ref": "149",
+"lanes": "1",
+"maxspeed:advisory": "40",
+"oneway": "yes",
+"surface": "asphalt",
+"turn:lanes": "slight_left;through"
+}
+},
+{
+"type": "way",
+"id": 15706359,
+"center": {
+"lat": 43.6324017,
+"lon": -79.4346645
+},
+"tags": {
+"destination:street": "Jameson Avenue",
+"hgv": "no",
+"highway": "motorway_link",
+"lanes": "1",
+"oneway": "yes",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 78255255,
+"center": {
+"lat": 43.6340536,
+"lon": -79.4343941
+},
+"tags": {
+"amenity": "parking",
+"parking": "surface",
+"source": "yahoo"
+}
+},
+{
+"type": "way",
+"id": 149479416,
+"center": {
+"lat": 43.6333594,
+"lon": -79.4328178
+},
+"tags": {
+"highway": "motorway",
+"lanes": "3",
+"lit": "yes",
+"maxspeed": "90",
+"name": "Gardiner Expressway",
+"noref": "yes",
+"official_name": "Frederick G. Gardiner Expressway",
+"oneway": "yes",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 219043983,
+"center": {
+"lat": 43.6347078,
+"lon": -79.434112
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 329385929,
+"center": {
+"lat": 43.6325471,
+"lon": -79.4324632
+},
+"tags": {
+"highway": "motorway",
+"lanes": "3",
+"lit": "yes",
+"maxspeed": "90",
+"name": "Gardiner Expressway",
+"noref": "yes",
+"official_name": "Frederick G. Gardiner Expressway",
+"oneway": "yes",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 329385934,
+"center": {
+"lat": 43.6321969,
+"lon": -79.4344043
+},
+"tags": {
+"destination:street": "Lake Shore Boulevard",
+"highway": "motorway_link",
+"lanes": "1",
+"maxspeed": "40",
+"oneway": "yes",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 712078934,
+"center": {
+"lat": 43.6353385,
+"lon": -79.4331483
+},
+"tags": {
+"addr:city": "Toronto",
+"addr:street": "Dunn Avenue",
+"amenity": "hospital",
+"emergency": "no",
+"healthcare": "hospital",
+"name": "E.W. Bickle Centre for Complex Continuing Care",
+"note": "89 Close Avenue, 130 Dunn Avenue Toronto Rehab",
+"operator": "University Health Network",
+"wheelchair": "yes"
+}
+},
+{
+"type": "way",
+"id": 1287656814,
+"center": {
+"lat": 43.6334961,
+"lon": -79.4360675
+},
+"tags": {
+"highway": "motorway",
+"lanes": "3",
+"lit": "yes",
+"maxspeed": "90",
+"name": "Gardiner Expressway",
+"noref": "yes",
+"official_name": "Frederick G. Gardiner Expressway",
+"oneway": "yes",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 1287656815,
+"center": {
+"lat": 43.6327913,
+"lon": -79.4342716
+},
+"tags": {
+"highway": "motorway",
+"lanes": "3",
+"lit": "yes",
+"maxspeed": "90",
+"name": "Gardiner Expressway",
+"noref": "yes",
+"official_name": "Frederick G. Gardiner Expressway",
+"oneway": "yes",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 1289751912,
+"center": {
+"lat": 43.6345017,
+"lon": -79.434429
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+}
+],
+"rev:43.7764312,-79.2317448": {
+"place_id": 351370516,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "node",
+"osm_id": 896596216,
+"lat": "43.7763036",
+"lon": "-79.2312580",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 8.130235751883753e-05,
+"addresstype": "place",
+"name": "",
+"display_name": "Ellesmere Road, Golfdale-Cedarbrae-Woburn, Scarborough\u2014Guildwood, Scarborough, Toronto, Ontario, Canada",
+"address": {
+"road": "Ellesmere Road",
+"city_block": "Golfdale-Cedarbrae-Woburn",
+"ward": "Scarborough\u2014Guildwood",
+"suburb": "Scarborough",
+"city": "Toronto",
+"state": "Ontario",
+"ISO3166-2-lvl4": "CA-ON",
+"country": "Canada",
+"country_code": "ca"
+},
+"boundingbox": [
+"43.7762536",
+"43.7763536",
+"-79.2313080",
+"-79.2312080"
+]
+},
+"rev:43.6385444,-79.3921331": {
+"place_id": 420881626,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 24590161,
+"lat": "43.6385462",
+"lon": "-79.3921298",
+"category": "highway",
+"type": "primary",
+"place_rank": 26,
+"importance": 0.05341463569085218,
+"addresstype": "primary",
+"name": "Spadina Avenue",
+"display_name": "Spadina Avenue, Harbourfront-CityPlace, Downtown, Spadina\u2014Fort York, Toronto, Ontario, Canada",
+"address": {
+"road": "Spadina Avenue",
+"neighbourhood": "Harbourfront-CityPlace",
+"quarter": "Downtown",
+"ward": "Spadina\u2014Fort York",
+"city": "Toronto",
+"state": "Ontario",
+"ISO3166-2-lvl4": "CA-ON",
+"country": "Canada",
+"country_code": "ca"
+},
+"boundingbox": [
+"43.6385401",
+"43.6386014",
+"-79.3921603",
+"-79.3921264"
+]
+},
+"ovp:43.6385444,-79.3921331": [
+{
+"type": "node",
+"id": 267456385,
+"lat": 43.6385584,
+"lon": -79.3907871,
+"tags": {
+"access": "yes",
+"amenity": "parking",
+"fee": "yes",
+"parking": "multi-storey"
+}
+},
+{
+"type": "way",
+"id": 19881842,
+"center": {
+"lat": 43.6386743,
+"lon": -79.3934689
+},
+"tags": {
+"destination:street": "Gardiner Expressway",
+"highway": "motorway_link",
+"lanes": "1",
+"oneway": "yes",
+"sidewalk": "no",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 19882355,
+"center": {
+"lat": 43.6392133,
+"lon": -79.3903035
+},
+"tags": {
+"bridge": "yes",
+"destination:street": "Spadina Avenue",
+"highway": "motorway_link",
+"lanes": "1",
+"layer": "2",
+"oneway": "yes",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 30679734,
+"center": {
+"lat": 43.6386264,
+"lon": -79.3922723
+},
+"tags": {
+"bicycle": "no",
+"covered": "yes",
+"destination:street": "Spadina Avenue",
+"highway": "motorway_link",
+"lanes": "2",
+"oneway": "yes",
+"surface": "asphalt",
+"turn:lanes": "left|left"
+}
+},
+{
+"type": "way",
+"id": 34398658,
+"center": {
+"lat": 43.6391962,
+"lon": -79.3909529
+},
+"tags": {
+"bridge": "yes",
+"destination:street": "Lake Shore Boulevard",
+"highway": "motorway_link",
+"lanes": "1",
+"layer": "2",
+"oneway": "yes",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 34398659,
+"center": {
+"lat": 43.6394473,
+"lon": -79.3917069
+},
+"tags": {
+"destination:street": "Spadina Avenue",
+"highway": "motorway_link",
+"lanes": "1",
+"oneway": "yes",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 34398661,
+"center": {
+"lat": 43.6384893,
+"lon": -79.394491
+},
+"tags": {
+"bridge": "yes",
+"destination:street": "Gardiner Expressway West",
+"highway": "motorway_link",
+"lanes": "1",
+"layer": "2",
+"oneway": "yes",
+"sidewalk": "no",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 34398663,
+"center": {
+"lat": 43.6383762,
+"lon": -79.3932591
+},
+"tags": {
+"destination:street": "Spadina Avenue",
+"highway": "motorway_link",
+"lanes": "2",
+"oneway": "yes",
+"surface": "asphalt",
+"turn:lanes": "left|left"
+}
+},
+{
+"type": "way",
+"id": 34398664,
+"center": {
+"lat": 43.6382264,
+"lon": -79.3941641
+},
+"tags": {
+"destination:street": "Spadina Avenue",
+"highway": "motorway_link",
+"lanes": "1",
+"oneway": "yes",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 123991331,
+"center": {
+"lat": 43.6387259,
+"lon": -79.3933895
+},
+"tags": {
+"bridge": "yes",
+"destination:street": "Dunn Avenue",
+"highway": "motorway",
+"lanes": "3",
+"layer": "3",
+"lit": "yes",
+"maxspeed": "90",
+"name": "Gardiner Expressway",
+"noref": "yes",
+"official_name": "Frederick G. Gardiner Expressway",
+"oneway": "yes",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 300579849,
+"center": {
+"lat": 43.6382809,
+"lon": -79.3954981
+},
+"tags": {
+"bridge": "yes",
+"destination": "York Bay",
+"destination:street": "Yonge street",
+"highway": "motorway",
+"lanes": "3",
+"layer": "3",
+"lit": "yes",
+"maxspeed": "90",
+"name": "Gardiner Expressway",
+"noref": "yes",
+"official_name": "Frederick G. Gardiner Expressway",
+"oneway": "yes",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 684639049,
+"center": {
+"lat": 43.638485,
+"lon": -79.3927299
+},
+"tags": {
+"destination:street": "Spadina Avenue",
+"highway": "motorway_link",
+"lanes": "2",
+"oneway": "yes",
+"surface": "asphalt",
+"turn:lanes": "left|left"
+}
+},
+{
+"type": "way",
+"id": 1287404064,
+"center": {
+"lat": 43.6388736,
+"lon": -79.390833
+},
+"tags": {
+"bridge": "yes",
+"destination": "York Bay",
+"destination:street": "Yonge street",
+"highway": "motorway",
+"lanes": "3",
+"layer": "3",
+"lit": "yes",
+"maxspeed": "90",
+"name": "Gardiner Expressway",
+"noref": "yes",
+"official_name": "Frederick G. Gardiner Expressway",
+"oneway": "yes",
+"surface": "asphalt",
+"turn:lanes": "none|through;slight_right|slight_right"
+}
+},
+{
+"type": "way",
+"id": 1310959064,
+"center": {
+"lat": 43.6382407,
+"lon": -79.3925237
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"fee": "no",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 1536909367,
+"center": {
+"lat": 43.6387165,
+"lon": -79.3908489
+},
+"tags": {
+"amenity": "parking"
+}
+}
+],
+"rev:43.7207808,-79.3325817": {
+"place_id": 352515133,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "node",
+"osm_id": 804585881,
+"lat": "43.7207608",
+"lon": "-79.3324486",
+"category": "place",
+"type": "house",
+"place_rank": 30,
+"importance": 8.130235751883753e-05,
+"addresstype": "place",
+"name": "",
+"display_name": "Ferrand Drive, Flemingdon Park, Don Valley East, North York, Toronto, Ontario, Canada",
+"address": {
+"road": "Ferrand Drive",
+"neighbourhood": "Flemingdon Park",
+"ward": "Don Valley East",
+"city_district": "North York",
+"city": "Toronto",
+"state": "Ontario",
+"ISO3166-2-lvl4": "CA-ON",
+"country": "Canada",
+"country_code": "ca"
+},
+"boundingbox": [
+"43.7207108",
+"43.7208108",
+"-79.3324986",
+"-79.3323986"
+]
+},
+"ovp:43.7207808,-79.3325817": [
+{
+"type": "way",
+"id": 4043989,
+"center": {
+"lat": 43.7213962,
+"lon": -79.3313166
+},
+"tags": {
+"destination:street": "Don Valley Parkway South",
+"highway": "motorway_link",
+"lanes": "1",
+"maxspeed:advisory": "40",
+"oneway": "yes",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 31364058,
+"center": {
+"lat": 43.7199745,
+"lon": -79.3307555
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"building": "garage",
+"parking": "multi-storey"
+}
+},
+{
+"type": "way",
+"id": 61980816,
+"center": {
+"lat": 43.7220304,
+"lon": -79.3316411
+},
+"tags": {
+"access": "no",
+"bus": "yes",
+"destination:street": "Don Valley Parkway South",
+"highway": "motorway_link",
+"lanes": "1",
+"oneway": "yes",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 68312534,
+"center": {
+"lat": 43.7203961,
+"lon": -79.3309018
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"source": "yahoo"
+}
+},
+{
+"type": "way",
+"id": 111089405,
+"center": {
+"lat": 43.7215382,
+"lon": -79.3323197
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"source": "Bing",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 111090355,
+"center": {
+"lat": 43.7198863,
+"lon": -79.3310744
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"source": "Bing"
+}
+}
+],
+"rev:43.7572300,-79.5177211": {
+"place_id": 352781903,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "node",
+"osm_id": 13190016241,
+"lat": "43.7572507",
+"lon": "-79.5177460",
+"category": "railway",
+"type": "station",
+"place_rank": 30,
+"importance": 8.130235751883753e-05,
+"addresstype": "railway",
+"name": "Jane and Finch",
+"display_name": "Jane and Finch, Jane Street, Black Creek, Humber River\u2014Black Creek, North York, Toronto, Ontario, Canada",
+"address": {
+"railway": "Jane and Finch",
+"road": "Jane Street",
+"neighbourhood": "Black Creek",
+"ward": "Humber River\u2014Black Creek",
+"city_district": "North York",
+"city": "Toronto",
+"state": "Ontario",
+"ISO3166-2-lvl4": "CA-ON",
+"country": "Canada",
+"country_code": "ca"
+},
+"boundingbox": [
+"43.7522507",
+"43.7622507",
+"-79.5227460",
+"-79.5127460"
+]
+},
+"ovp:43.7572300,-79.5177211": [
+{
+"type": "node",
+"id": 13190016241,
+"lat": 43.7572507,
+"lon": -79.517746,
+"tags": {
+"light_rail": "yes",
+"name": "Jane and Finch",
+"network": "TTC",
+"operator": "Toronto Transit Commission",
+"operator:wikidata": "Q17978",
+"public_transport": "station",
+"railway": "station",
+"start_date": "2025-12-07",
+"station": "light_rail"
+}
+},
+{
+"type": "way",
+"id": 32518607,
+"center": {
+"lat": 43.7582359,
+"lon": -79.5193147
+},
+"tags": {
+"addr:city": "Toronto",
+"addr:province": "Ontario",
+"addr:street": "York Gate Boulevard",
+"building": "retail",
+"building:levels": "2",
+"layer": "1",
+"name": "Yorkgate Mall",
+"opening_hours": "Mo-Fr 10:00-21:00; Sa 09:30-18:00; Su 12:00-17:00",
+"operator": "SmartCentres",
+"shop": "mall"
+}
+},
+{
+"type": "way",
+"id": 244248042,
+"center": {
+"lat": 43.7576411,
+"lon": -79.518744
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"capacity:disabled": "1",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 245375214,
+"center": {
+"lat": 43.758482,
+"lon": -79.5171674
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 245375215,
+"center": {
+"lat": 43.7583781,
+"lon": -79.5172195
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 245375216,
+"center": {
+"lat": 43.7587151,
+"lon": -79.5175404
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 417125967,
+"center": {
+"lat": 43.7579833,
+"lon": -79.5185223
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"parking": "surface",
+"source": "Bing",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 417125968,
+"center": {
+"lat": 43.757912,
+"lon": -79.5189126
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"parking": "surface",
+"source": "Bing",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 680378896,
+"center": {
+"lat": 43.7567815,
+"lon": -79.5153431
+},
+"tags": {
+"amenity": "parking",
+"fee": "no",
+"name": "Jane-Finch Mall Parking Lot",
+"note": "People drive like crazy!",
+"park_ride": "no",
+"parking": "surface",
+"supervised": "no",
+"wheelchair": "yes"
+}
+},
+{
+"type": "relation",
+"id": 2254505,
+"center": {
+"lat": 43.7562664,
+"lon": -79.5187775
+},
+"tags": {
+"access": "permissive",
+"amenity": "parking",
+"lit": "yes",
+"parking": "surface",
+"source": "Bing",
+"type": "multipolygon"
+}
+}
+],
+"rev:43.7832893,-79.2882636": {
+"place_id": 350344352,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 36887704,
+"lat": "43.7833362",
+"lon": "-79.2882732",
+"category": "highway",
+"type": "secondary",
+"place_rank": 26,
+"importance": 0.05341463569085218,
+"addresstype": "secondary",
+"name": "Sheppard Avenue East",
+"display_name": "Sheppard Avenue East, Agincourt South-Malvern West, Scarborough\u2014Agincourt, Scarborough, Toronto, Ontario, Canada",
+"address": {
+"road": "Sheppard Avenue East",
+"city_block": "Agincourt South-Malvern West",
+"ward": "Scarborough\u2014Agincourt",
+"suburb": "Scarborough",
+"city": "Toronto",
+"state": "Ontario",
+"ISO3166-2-lvl4": "CA-ON",
+"country": "Canada",
+"country_code": "ca"
+},
+"boundingbox": [
+"43.7833134",
+"43.7833507",
+"-79.2883846",
+"-79.2882020"
+]
+},
+"ovp:43.7832893,-79.2882636": [
+{
+"type": "node",
+"id": 2448734909,
+"lat": 43.783704,
+"lon": -79.2889632,
+"tags": {
+"access": "private",
+"amenity": "parking",
+"layer": "-1",
+"parking": "underground"
+}
+},
+{
+"type": "way",
+"id": 57053337,
+"center": {
+"lat": 43.784229,
+"lon": -79.2875525
+},
+"tags": {
+"access": "private",
+"addr:city": "Scarborough",
+"addr:street": "Kennedy Road",
+"amenity": "parking",
+"building": "garage",
+"opendata:type": "115001",
+"parking": "multi-storey"
+}
+},
+{
+"type": "way",
+"id": 122318297,
+"center": {
+"lat": 43.7822405,
+"lon": -79.2898586
+},
+"tags": {
+"amenity": "parking",
+"parking": "surface",
+"source": "Bing"
+}
+},
+{
+"type": "way",
+"id": 299314574,
+"center": {
+"lat": 43.7845229,
+"lon": -79.2881567
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 299314575,
+"center": {
+"lat": 43.7840868,
+"lon": -79.287756
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 299315021,
+"center": {
+"lat": 43.7838949,
+"lon": -79.287134
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 299315023,
+"center": {
+"lat": 43.7840528,
+"lon": -79.2868521
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 300553047,
+"center": {
+"lat": 43.7831487,
+"lon": -79.2875289
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"fee": "no",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 300553048,
+"center": {
+"lat": 43.782808,
+"lon": -79.2874643
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"fee": "no",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 300553093,
+"center": {
+"lat": 43.7822539,
+"lon": -79.2871388
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 344025750,
+"center": {
+"lat": 43.7835025,
+"lon": -79.286382
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"fee": "no",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 375834465,
+"center": {
+"lat": 43.7824226,
+"lon": -79.2886692
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "relation",
+"id": 1671957,
+"center": {
+"lat": 43.7839325,
+"lon": -79.291798
+},
+"tags": {
+"access": "permissive",
+"amenity": "parking",
+"parking": "surface",
+"source": "Bing",
+"type": "multipolygon"
+}
+}
+],
+"rev:43.7625100,-79.5323796": {
+"place_id": 350034209,
+"licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+"osm_type": "way",
+"osm_id": 150104878,
+"lat": "43.7625095",
+"lon": "-79.5323818",
+"category": "highway",
+"type": "motorway",
+"place_rank": 26,
+"importance": 0.05341463569085218,
+"addresstype": "motorway",
+"name": "Highway 400",
+"display_name": "Highway 400, Black Creek, Humber River\u2014Black Creek, North York, Toronto, Ontario, Canada",
+"address": {
+"road": "Highway 400",
+"neighbourhood": "Black Creek",
+"ward": "Humber River\u2014Black Creek",
+"city_district": "North York",
+"city": "Toronto",
+"state": "Ontario",
+"ISO3166-2-lvl4": "CA-ON",
+"country": "Canada",
+"country_code": "ca"
+},
+"boundingbox": [
+"43.7623239",
+"43.7663122",
+"-79.5332879",
+"-79.5323372"
+]
+},
+"ovp:43.7625100,-79.5323796": [
+{
+"type": "way",
+"id": 74653722,
+"center": {
+"lat": 43.7646802,
+"lon": -79.5332705
+},
+"tags": {
+"NHS": "yes",
+"access": "yes",
+"highway": "motorway",
+"horse": "no",
+"lanes": "6",
+"maxspeed": "110",
+"maxspeed:hgv": "105",
+"name": "Highway 400",
+"oneway": "yes",
+"ref": "400",
+"surface": "asphalt",
+"turn:lanes": "none|none|none|none|through;slight_right|slight_right"
+}
+},
+{
+"type": "way",
+"id": 150104878,
+"center": {
+"lat": 43.764318,
+"lon": -79.5328126
+},
+"tags": {
+"NHS": "yes",
+"access": "yes",
+"highway": "motorway",
+"horse": "no",
+"lanes": "5",
+"maxspeed": "110",
+"maxspeed:hgv": "105",
+"name": "Highway 400",
+"oneway": "yes",
+"ref": "400",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 150104882,
+"center": {
+"lat": 43.761043,
+"lon": -79.5320277
+},
+"tags": {
+"NHS": "yes",
+"access": "yes",
+"highway": "motorway",
+"horse": "no",
+"lanes": "6",
+"maxspeed": "110",
+"maxspeed:hgv": "105",
+"name": "Highway 400",
+"oneway": "yes",
+"ref": "400",
+"surface": "asphalt"
+}
+}
+],
+"ovp:43.7399609,-79.3296402": [
+{
+"type": "way",
+"id": 17807150,
+"center": {
+"lat": 43.7414428,
+"lon": -79.3303198
+},
+"tags": {
+"destination:street": "Don Valley Parkway North",
+"highway": "motorway_link",
+"lanes": "1",
+"maxspeed:advisory": "40",
+"oneway": "yes",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 130503109,
+"center": {
+"lat": 43.7388126,
+"lon": -79.3295581
+},
+"tags": {
+"access": "yes",
+"amenity": "parking",
+"capacity": "53",
+"parking": "surface"
+}
+},
+{
+"type": "way",
+"id": 142987566,
+"center": {
+"lat": 43.7382298,
+"lon": -79.3313696
+},
+"tags": {
+"destination:street": "Lawrence Avenue East",
+"highway": "motorway_link",
+"junction:ref": "12A",
+"lanes": "1",
+"maxspeed:advisory": "40",
+"oneway": "yes",
+"source": "NRCan-CanVec-8.0",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 142987788,
+"center": {
+"lat": 43.7403945,
+"lon": -79.3314838
+},
+"tags": {
+"destination:street": "Lawrence Avenue West",
+"highway": "motorway_link",
+"junction:ref": "12B",
+"lanes": "1",
+"maxspeed:advisory": "30",
+"oneway": "yes",
+"source": "NRCan-CanVec-8.0",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 186550628,
+"center": {
+"lat": 43.7408088,
+"lon": -79.3279855
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"source": "Bing"
+}
+},
+{
+"type": "way",
+"id": 186550629,
+"center": {
+"lat": 43.740966,
+"lon": -79.3291328
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"source": "Bing"
+}
+},
+{
+"type": "way",
+"id": 434771665,
+"center": {
+"lat": 43.7396365,
+"lon": -79.3295356
+},
+"tags": {
+"amenity": "parking",
+"capacity": "3",
+"parking": "surface"
+}
+}
+],
+"ovp:43.7658207,-79.2810966": [
+{
+"type": "way",
+"id": 122368771,
+"center": {
+"lat": 43.7663153,
+"lon": -79.2833683
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"parking": "surface",
+"source": "Bing",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 241020593,
+"center": {
+"lat": 43.7655658,
+"lon": -79.280499
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 274980931,
+"center": {
+"lat": 43.7650278,
+"lon": -79.2797632
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 304451411,
+"center": {
+"lat": 43.7672786,
+"lon": -79.2806497
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"fee": "no",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 370263807,
+"center": {
+"lat": 43.7651662,
+"lon": -79.2817256
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 370263808,
+"center": {
+"lat": 43.7652903,
+"lon": -79.2814974
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"capacity:disabled": "2",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 467250239,
+"center": {
+"lat": 43.7665188,
+"lon": -79.2805799
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"fee": "no",
+"parking": "surface",
+"source": "Bing",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 467250240,
+"center": {
+"lat": 43.7664045,
+"lon": -79.2816219
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"fee": "no",
+"maxstay": "2 hours",
+"parking": "surface",
+"source": "Bing",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 467250241,
+"center": {
+"lat": 43.7670926,
+"lon": -79.281987
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"fee": "no",
+"parking": "surface",
+"source": "Bing",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 467250242,
+"center": {
+"lat": 43.7665048,
+"lon": -79.2826197
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"fee": "no",
+"maxstay": "3 hours",
+"parking": "surface",
+"source": "Bing",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 467250681,
+"center": {
+"lat": 43.7667498,
+"lon": -79.2793406
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"parking": "surface",
+"source": "Bing",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 467250682,
+"center": {
+"lat": 43.7664233,
+"lon": -79.2803383
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"parking": "surface",
+"source": "Bing",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 467251900,
+"center": {
+"lat": 43.765298,
+"lon": -79.2797427
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"parking": "surface",
+"source": "Bing",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 467251901,
+"center": {
+"lat": 43.7657453,
+"lon": -79.2795747
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"parking": "surface",
+"source": "Bing",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 467251902,
+"center": {
+"lat": 43.7656233,
+"lon": -79.2799314
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"parking": "surface",
+"source": "Bing",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 503889478,
+"center": {
+"lat": 43.7649377,
+"lon": -79.2815575
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+}
+],
+"ovp:43.7764312,-79.2317448": [
+{
+"type": "way",
+"id": 89185221,
+"center": {
+"lat": 43.7769337,
+"lon": -79.2338289
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"building": "garage",
+"parking": "multi-storey"
+}
+},
+{
+"type": "way",
+"id": 96909176,
+"center": {
+"lat": 43.77541,
+"lon": -79.2327238
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"source": "Bing"
+}
+},
+{
+"type": "way",
+"id": 96909246,
+"center": {
+"lat": 43.7745359,
+"lon": -79.2321091
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"source": "Bing"
+}
+},
+{
+"type": "way",
+"id": 123421198,
+"center": {
+"lat": 43.7758057,
+"lon": -79.2298422
+},
+"tags": {
+"access": "permissive",
+"amenity": "parking",
+"parking": "surface",
+"source": "Bing"
+}
+},
+{
+"type": "way",
+"id": 123421199,
+"center": {
+"lat": 43.7757957,
+"lon": -79.2305775
+},
+"tags": {
+"access": "permissive",
+"amenity": "parking",
+"parking": "surface",
+"source": "Bing"
+}
+},
+{
+"type": "way",
+"id": 123421364,
+"center": {
+"lat": 43.7779687,
+"lon": -79.2311781
+},
+"tags": {
+"amenity": "parking",
+"parking": "surface",
+"source": "Bing"
+}
+},
+{
+"type": "way",
+"id": 370262340,
+"center": {
+"lat": 43.7772521,
+"lon": -79.2314284
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 370438814,
+"center": {
+"lat": 43.7754781,
+"lon": -79.2320172
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 370438815,
+"center": {
+"lat": 43.7755102,
+"lon": -79.2322956
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 370438816,
+"center": {
+"lat": 43.7759124,
+"lon": -79.2321126
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"capacity:disabled": "1",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 371247654,
+"center": {
+"lat": 43.7764308,
+"lon": -79.2330989
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"parking": "surface",
+"source": "City of Toronto Open Data",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 371247655,
+"center": {
+"lat": 43.7770192,
+"lon": -79.2331799
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"capacity:disabled": "4",
+"parking": "surface",
+"source": "City of Toronto Open Data",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 371247656,
+"center": {
+"lat": 43.7768453,
+"lon": -79.233165
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"capacity:disabled": "2",
+"parking": "surface",
+"source": "City of Toronto Open Data",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 371247707,
+"center": {
+"lat": 43.7771356,
+"lon": -79.232393
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"capacity:disabled": "4",
+"fee": "no",
+"parking": "surface",
+"source": "City of Toronto Open Data",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 371247708,
+"center": {
+"lat": 43.7774584,
+"lon": -79.2334144
+},
+"tags": {
+"access": "customers",
+"amenity": "parking",
+"capacity:disabled": "4",
+"fee": "no",
+"parking": "surface",
+"source": "City of Toronto Open Data",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 371248240,
+"center": {
+"lat": 43.7754806,
+"lon": -79.2335339
+},
+"tags": {
+"access": "private",
+"amenity": "parking",
+"parking": "surface",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 449304526,
+"center": {
+"lat": 43.776336,
+"lon": -79.2307295
+},
+"tags": {
+"building": "retail",
+"name": "Panchvati Supermarket",
+"shop": "supermarket"
+}
+}
+]
+}

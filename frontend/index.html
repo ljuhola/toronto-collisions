@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Toronto Collision Map</title>
+  <meta name="description" content="Toronto Police traffic collisions along Yonge, Bloor and Queen, binned by segment.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">
+  <link rel="stylesheet" href="css/app.css">
+  <script src="vendor/maplibre/maplibre-gl.js"></script>
+  <script src="js/analytics.js"></script>
+  <script defer src="/_vercel/insights/script.js"></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <div id="boot-error" role="alert" hidden></div>
+  <div id="app">
+    <header id="topbar">
+      <div class="brand"><h1>Toronto Collision Map</h1><p id="title-extent" class="muted">Loading…</p></div>
+      <div class="controls">
+        <button id="back-to-city" type="button" class="backbtn">← City map</button>
+        <div id="corridor-picker" class="picker"></div>
+        <button id="route-btn" type="button" class="backbtn" hidden>Route</button>
+        <div id="mode-toggle" class="seg"></div>
+        <div class="seg-wrap"><span class="lbl">Segment</span><div id="bin-toggle" class="seg"></div></div>
+      </div>
+    </header>
+    <div id="map" aria-label="Map of collisions along the selected street"></div>
+    <div id="sheet">
+      <button id="sheet-toggle" type="button" aria-expanded="true" aria-controls="sheet-body"><span class="grip"></span><span class="sr">Show or hide panel</span></button>
+      <div id="sheet-body">
+        <section id="chart-wrap"><div class="chart-head"><p id="summary" class="muted small"></p><div id="chart-tools"></div></div><p id="bar-note" class="muted small" hidden></p><p id="bin-note" class="muted small"></p><div id="chart"></div></section>
+        <aside id="side">
+          <section id="route-panel" aria-label="Route"></section>
+          <section id="street-panel" aria-label="Street"></section>
+          <section id="welcome" hidden></section>
+          <section id="intro">
+            <p id="intro-text"></p>
+            <button id="route-link" type="button" class="linkbtn" hidden>Plan a route →</button>
+            <div id="intro-legend"></div>
+          </section>
+          <section id="streets-panel" aria-label="Streets" hidden></section>
+          <section id="top-fsum" aria-label="Filters" hidden>
+            <p id="top-fsum-text" class="small"></p>
+            <button type="button" id="top-fsum-btn" class="rp-btn" aria-expanded="false" aria-controls="year-picker filters">Change filters</button>
+          </section>
+          <section id="year-picker">
+            <div class="fhead"><h2 id="year-h">Year</h2></div>
+            <div id="year-mode" hidden></div>
+            <div id="year-toggle" class="chips" role="group" aria-label="Years"></div>
+            <div id="year-compact"></div>
+            <p id="year-summary" class="muted small" hidden></p>
+            <p id="year-status" class="small" aria-live="polite" hidden></p>
+            <div id="year-note" hidden></div>
+          </section>
+          <section id="filters">
+            <div class="fhead"><h2>Filters</h2><button id="filters-reset" type="button" class="link" title="Back to the newest year, all severities and all road users. The map view stays.">Reset filters</button></div>
+            <p class="grp" id="sev-grp">Severity</p>
+            <div id="sev-filter" class="chips" role="group" aria-labelledby="sev-grp"></div>
+            <p class="grp" id="user-grp">Involving <span class="muted">(none selected = all)</span></p>
+            <div id="user-filter" class="chips" role="group" aria-labelledby="user-grp"></div>
+          </section>
+          <div id="city-tabs" class="seg tabs" role="group" aria-label="City panel" hidden>
+            <button type="button" id="tab-map" aria-pressed="true" aria-controls="detail">Map</button>
+            <button type="button" id="tab-top" aria-pressed="false" aria-controls="top-panel">Top intersections</button>
+          </div>
+          <section id="top-panel" hidden aria-label="Top intersections"></section>
+          <section id="detail"></section>
+          <footer id="footer"></footer>
+        </aside>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

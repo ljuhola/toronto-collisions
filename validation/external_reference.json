@@ -1,0 +1,122 @@
+{
+  "star_total_2014_2021": {
+    "status": "not comparable, not quoted",
+    "note": "The article could not be read, so its method, scope and date are unknown; the figure is not used."
+  },
+  "notes": [
+    "Vision Zero dashboard and TPS dashboard were each read manually by the maintainer on 2026-11-24 (2022–2025 only).",
+    "The City's page footnote: from 2014 TPS made reportable-collision criteria stricter, so pre-2014 comparisons are unreliable (does not affect 2014–2025).",
+    "secondary_unverified holds news/blog figures that were not checked against a primary source; the validator does not use them."
+  ],
+  "tps_dashboard": {
+    "source": "Toronto Police Service, Fatal Collisions dashboard (tps.ca/data-maps/data-analytics/fatal-collisions/)",
+    "read": "read manually by the maintainer on 2026-11-24",
+    "unit": "fatalities (people killed) by victim road-user type, not fatal collisions",
+    "years": {
+      "2022": {
+        "total": 47,
+        "automobile": 14,
+        "cyclist": 1,
+        "motorcycle": 10,
+        "pedestrian": 22
+      },
+      "2023": {
+        "total": 38,
+        "automobile": 8,
+        "cyclist": 1,
+        "motorcycle": 5,
+        "pedestrian": 24
+      },
+      "2024": {
+        "total": 46,
+        "automobile": 14,
+        "cyclist": 6,
+        "motorcycle": 4,
+        "pedestrian": 22
+      },
+      "2025": {
+        "total": 38,
+        "automobile": 11,
+        "cyclist": 2,
+        "motorcycle": 7,
+        "pedestrian": 18
+      }
+    },
+    "status": "KNOWN_DIFFERENCE (non-blocking)"
+  },
+  "vision_zero_dashboard": {
+    "source": "City of Toronto Vision Zero dashboard, fatalities (toronto.ca, Vision Zero dashboard)",
+    "read": "read manually by the maintainer 2026-11-24",
+    "unit": "people killed by road-user type",
+    "rule": "From 1 Jan 2024 the dashboard includes fatalities from cyclist/micromobility collisions in which no motor vehicle was involved (City page, footnote on the fatalities dashboard).",
+    "maintainer_note": "The City reports a KSI data-transfer issue affecting its dashboard. Source: City of Toronto, Vision Zero \"Safety measures and mapping\" page (https://www.toronto.ca/services-payments/streets-parking-transportation/road-safety/vision-zero/safety-measures-and-mapping), read 2026-11-24. (The validator itself did not fetch the page.)",
+    "years": {
+      "2022": {
+        "total": 50,
+        "motorist": 16,
+        "cyclist": 2,
+        "motorcycle": 10,
+        "pedestrian": 22,
+        "micromobility": 0
+      },
+      "2023": {
+        "total": 45,
+        "motorist": 10,
+        "cyclist": 1,
+        "motorcycle": 5,
+        "pedestrian": 29,
+        "micromobility": 0
+      },
+      "2024": {
+        "total": 50,
+        "motorist": 15,
+        "cyclist": 7,
+        "motorcycle": 4,
+        "pedestrian": 24,
+        "micromobility": 0
+      },
+      "2025": {
+        "total": 40,
+        "motorist": 12,
+        "cyclist": 2,
+        "motorcycle": 5,
+        "pedestrian": 19,
+        "micromobility": 2
+      }
+    }
+  },
+  "secondary_unverified": {
+    "fatal_by_year": {
+      "2016": {
+        "cp24_cbc": "78 killed (CP24, 12 Jan 2026: \"lowest since 2016, when 78 people were killed\")"
+      },
+      "2015": {
+        "cp24_cbc": "78 killed per CBC (\"78 died the previous year\" before 2016): conflicts with CP24; see notes"
+      },
+      "2021": {
+        "secondary_persons": 60
+      },
+      "2022": {
+        "secondary_persons": 50
+      },
+      "2023": {
+        "secondary_persons": 45
+      },
+      "2024": {
+        "secondary_persons": 49
+      },
+      "2025": {
+        "secondary_persons": 42,
+        "cp24_cbc": "39 traffic fatalities (CP24, 12 Jan 2026)"
+      }
+    },
+    "columns": [
+      "secondary_persons",
+      "cp24_cbc"
+    ],
+    "column_labels": [
+      "Persons killed per a law-firm blog summarising TPS data (secondary source)",
+      "Other published figure (news)"
+    ]
+  }
+}

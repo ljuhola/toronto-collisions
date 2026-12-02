@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About this map · Toronto Collision Map</title>
+  <meta name="description" content="Where the data comes from, how to read the map, what the site sends to other services, and what it does not do.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="css/about.css">
+  <script src="js/analytics.js"></script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <main id="about">
+    <p><a href="index.html" class="back">← Back to the map</a></p>
+    <h1>About this map</h1>
+    <p class="lead">Toronto Collision Map shows police-reported traffic collisions in the City of Toronto, 2014 to 2025: where they cluster, how serious they were, and which road users were involved. You can look at the whole city, at 56 main streets, or at a route you choose.</p>
+    <p class="note"><b>Not official.</b> This is an independent project. It is not affiliated with, or endorsed by, the City of Toronto or the Toronto Police Service.</p>
+
+    <nav aria-label="On this page" class="toc">
+      <a href="#data">Data and licences</a> · <a href="#read">How to read the map</a> · <a href="#caveats">What the numbers are not</a> · <a href="#privacy">Privacy: what is sent where</a> · <a href="#access">Accessibility</a>
+    </nav>
+
+    <h2 id="data">Data and licences</h2>
+    <ul>
+      <li><b>Collisions:</b> <a href="https://data.tps.ca/" target="_blank" rel="noopener noreferrer">Toronto Police Service Open Data</a>, “Traffic Collisions”. Contains information licensed under the Ontario Open Government Licence.</li>
+      <li><b>Streets:</b> City of Toronto Open Data, <a href="https://open.toronto.ca/dataset/toronto-centreline-tcl/" target="_blank" rel="noopener noreferrer">Toronto Centreline (TCL)</a>. Contains information licensed under the Open Government Licence – Toronto.</li>
+      <li><b>Intersections:</b> City of Toronto Open Data, <a href="https://open.toronto.ca/dataset/intersection-file-city-of-toronto/" target="_blank" rel="noopener noreferrer">Intersection File - City of Toronto</a>. Contains information licensed under the Open Government Licence – Toronto.</li>
+      <li><b>City outline and former municipalities:</b> City of Toronto Open Data, <a href="https://open.toronto.ca/dataset/former-municipality-boundaries/" target="_blank" rel="noopener noreferrer">Former Municipality Boundaries</a>. Contains information licensed under the Open Government Licence – Toronto.</li>
+      <li><b>Neighbourhood names:</b> City of Toronto Open Data, <a href="https://open.toronto.ca/dataset/neighbourhoods/" target="_blank" rel="noopener noreferrer">Neighbourhoods</a>; used only to name the area of streets that share a name. Contains information licensed under the Open Government Licence – Toronto.</li>
+      <li><b>Base map:</b> © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a> (ODbL), served by <a href="https://openfreemap.org/" target="_blank" rel="noopener noreferrer">OpenFreeMap</a> from OpenMapTiles data, drawn with <a href="https://maplibre.org/" target="_blank" rel="noopener noreferrer">MapLibre GL JS</a> 5.24.1 (BSD-3-Clause licence, copyright MapLibre contributors; a copy of the library and its licence is served from this site).</li>
+      <li><b>Routes:</b> <a href="https://project-osrm.org/" target="_blank" rel="noopener noreferrer">OSRM</a> demo server (car routes), © OpenStreetMap contributors. <a href="https://www.openstreetmap.org/fixthemap" target="_blank" rel="noopener noreferrer">Fix the map</a>.</li>
+      <li><b>Address search:</b> <a href="https://photon.komoot.io/" target="_blank" rel="noopener noreferrer">Photon</a> (komoot), © OpenStreetMap contributors.</li>
+    </ul>
+    <p>The data is a snapshot: 2014 to 2025 are included; 2026 is not (it is incomplete).</p>
+    <p>The City of Toronto publishes its own map of fatal and serious-injury collisions, the <a href="https://www.toronto.ca/services-payments/streets-parking-transportation/road-safety/vision-zero/safety-measures-and-mapping/" target="_blank" rel="noopener noreferrer">Vision Zero Mapping Tool</a>. This map is an independent project and is not affiliated with it.</p>
+
+    <h2 id="read">How to read the map</h2>
+    <ul>
+      <li><b>City map:</b> each hexagon counts the collisions inside it; darker means more. Zoom in and the hexagons get smaller, and from street level each intersection is a circle (size = number of collisions, colour = the most serious kind there). The filters and the year apply to everything.</li>
+      <li><b>Street view:</b> a main street is cut into segments (50 to 500 m). Each bar and bubble counts the collisions in that segment. Colours: fatal (dark red), injury (orange), fail to remain (amber), property damage (grey). The labels are always written out too, so colour is never the only cue.</li>
+      <li><b>Top intersections:</b> in the city view, the “Top intersections” tab lists every intersection with a column for each severity (fatal, injury, property damage, fail to remain) and a total. It is ranked by fatal + injury collisions at first; the “Sort by” buttons let you pick any combination of severities, and the list is sorted by their sum. You can also search by street name and hide likely parking-lot locations. It follows the filters and the years you selected. A rank is among all intersections; “tied” means several share it. “Car-park” marks intersections where many collisions may have happened in nearby parking lots. More collisions does not mean more danger: busier places have more collisions.</li>
+      <li><b>Any street:</b> the street search finds every named street in Toronto (about 9,000), not only the 56 main streets. A street is drawn along its own Centreline line and counted the same way as a route: collisions snapped to intersections within 25 m of the line. A street that comes in separate pieces (for example where a railway or a ravine interrupts it) is offered one piece at a time; where a street has side branches or loops, only the longest path is on the line and the panel says how much is shown. Streets under 100 m, the 400-series highways and the QEW, and the Gardiner and the Don Valley Parkway are not offered.</li>
+      <li><b>Route:</b> choose a start and an end; the chart then follows the route, with distances measured along it. Each collision is counted at its nearest intersection, and intersections within 25 m of the route are included. A collision shown at an intersection may have happened nearby.</li>
+      <li><b>Severity:</b> a collision is counted as a fatal collision when the police record a fatality in it; “injury” from recorded injuries; “fail to remain” is a collision where a driver left the scene. The map counts collisions, not people: one fatal collision can involve more than one fatality, and no count here is a count of people.</li>
+    </ul>
+
+    <h2 id="caveats">What the numbers are not</h2>
+    <ul>
+      <li><b>Locations are approximate.</b> Almost every collision in the police data is located at an intersection (about 97% in 2025), so a collision shown at an intersection may have happened nearby, for example mid-block. A collision at the intersection of two streets counts in both streets’ totals, so adding up the totals of several streets can count the same collision twice.</li>
+      <li><b>Some collisions are missing from the map.</b> About 16% in 2025 have no usable location (coordinates of 0,0). The footer states the share for the year you are viewing. Every count is therefore a lower bound.</li>
+      <li><b>Highways are not included.</b> 400-series highways and the QEW are policed by the OPP, so they are not in the data. On a route, those stretches are dashed and hatched: they are “not counted”, not “no collisions”.</li>
+      <li><b>Elevated roads on a route.</b> On the Gardiner Expressway and the Don Valley Parkway, collisions on the streets below are not counted either, for the same reason.</li>
+      <li><b>The data ends at the city limits.</b> Empty land beyond the boundary does not mean “no collisions”.</li>
+      <li><b>Several years at once.</b> You can select a range of years or any combination. Counts are then totals over those years, and the page also shows the per-year average (the total divided by the number of years you selected, counting every selected year). 2020 and 2021 had much less traffic because of COVID-19, so counts in those years are lower for that reason; a note appears whenever either is selected. Hexagon colours are always relative to what you are looking at, and the legend shows the actual numbers and the period.</li>
+      <li><b>Years are not all comparable.</b> Reporting changed over time: in 2020 to 2022 fail-to-remain and property-damage collisions were under-recorded (and travel dropped because of COVID-19); 2023 on is the most consistent. Compare fatal and injury collisions across years with care, and do not read 2023 against 2022 as a rise in hit-and-runs.</li>
+      <li><b>Not a safety rating.</b> Counts are not rates: busy streets have more collisions because more people use them. Nothing here says a place is safe or unsafe.</li>
+    </ul>
+
+    <h2 id="privacy">Privacy: what is sent where</h2>
+    <p>This site has no accounts, no cookies and no advertising, and it keeps no database about you. It counts visits with Vercel Web Analytics (anonymous page-view statistics, described below). It stores exactly one thing in your browser: whether you have closed the welcome card (a single setting in your browser’s local storage, the name <code>tcm-welcome-closed</code> with the value <code>1</code>, written only when you press the close button). It stays on your device, is never sent anywhere, and you can remove it by clearing this site’s data; if your browser blocks storage, the card simply shows again next time. What your browser does send to other services, and when:</p>
+    <table class="priv">
+      <thead><tr><th>Service</th><th>What it receives</th><th>When</th></tr></thead>
+      <tbody>
+        <tr><td><b>tiles.openfreemap.org</b> (OpenFreeMap)</td><td>Your IP address and the map tiles for the area you are viewing (so, roughly, where you are looking).</td><td>Whenever the map is shown or moved.</td></tr>
+        <tr><td><b>photon.komoot.io</b> (Photon, an OpenStreetMap project run by komoot)</td><td>Your IP address and the text you type in a route address box.</td><td>Only when you type at least three characters in a route address box, after you pause typing. A fixed point in Toronto is sent to rank results; your map view is not.</td></tr>
+        <tr><td><b>router.project-osrm.org</b> (OSRM demo server, sponsored by FOSSGIS e.V.)</td><td>Your IP address and the two route points (start and end coordinates).</td><td>Only when both route points are set, or one of them changes.</td></tr>
+        <tr><td><b>This site’s host, Vercel</b> (Vercel Web Analytics, loaded from this site’s own address, <code>/_vercel/insights</code>)</td><td>An anonymous page view: the page address without its <code>?…</code> and <code>#…</code> parts (so never the map position, the years, a street or intersection, or route points), the referring page, a timestamp, your country, region and city, your browser and operating system with their versions, and whether your device is a phone, tablet or computer. According to Vercel, this data is anonymous and not tied to any person or IP address, no personal identifiers that follow you across sites are collected, no cookies are used, a visitor is told apart only by a hash made from the request, and that is discarded after 24 hours. It is used for aggregate statistics only.</td><td>When a page of this site loads (the map or this page), and possibly when you move between views inside the map.</td></tr>
+      </tbody>
+    </table>
+    <ul>
+      <li><b>Who runs them.</b> The routing service (OSRM demo server) is, according to the OSRM project, sponsored by <a href="https://fossgis.de/" target="_blank" rel="noopener noreferrer">FOSSGIS e.V.</a>, a German association; its <a href="https://fossgis.de/datenschutzerkl%C3%A4rung/" target="_blank" rel="noopener noreferrer">privacy statement</a> and <a href="https://fossgis.de/arbeitsgruppen/osm-server/nutzungsbedingungen/" target="_blank" rel="noopener noreferrer">terms of use</a> are in German. The address search (Photon) is, according to its own page, run by <a href="https://www.komoot.de/" target="_blank" rel="noopener noreferrer">komoot</a> (komoot GmbH, Germany). The Photon page links no privacy statement of its own; <a href="https://www.komoot.com/privacy" target="_blank" rel="noopener noreferrer">komoot’s general privacy policy</a> does not mention Photon, so we cannot say what Photon records.</li>
+      <li><b>Outside Canada.</b> Neither service says where its servers are. Because both operators are based in Germany, assume that what you send to them leaves Canada. The collision data itself is served from this site.</li>
+      <li>A route link (<code>#route/…</code>) contains the two points. If you share the link, you share those two places. The part after <code>#</code> is not sent to the site's server.</li>
+      <li>A street link (<code>#street/…</code>) names the street, and an intersection link (<code>#intersection/…</code>) names the intersection (its City of Toronto Centreline number). A link to the city map also carries the map position (<code>?pos=…</code>) and the years (<code>?years=…</code>); unlike the part after <code>#</code>, that part of the address is sent to the site's host with the page request. It is a position on the map, not where you are, and other views carry no position.</li>
+      <li>The site is delivered as static files by its host (Vercel), which keeps ordinary server logs under its own privacy policy. The address of the page you ask for, including the <code>?pos=…</code> and <code>?years=…</code> part of a city-map link, is in those logs; the analytics above does not keep that part. You can block analytics with a content blocker; the site works the same without it. <a href="https://vercel.com/docs/analytics/privacy-policy" target="_blank" rel="noopener noreferrer">Vercel’s description of what Web Analytics collects</a>.</li>
+      <li>The services above have their own privacy policies and terms; they are public, free, best-effort services and may change or stop.</li>
+    </ul>
+
+    <h2 id="access">Accessibility</h2>
+    <p>The controls are real buttons and inputs with visible focus, the labels are written out, colours are never the only cue, and we aim for WCAG 2.1 AA and have checked text and accent colour contrast. The route address boxes work with the keyboard (arrow keys, Enter, Escape) and screen readers.</p>
+    <p><b>Known gaps:</b> the map itself cannot be operated with a keyboard, and there is no spoken summary of what the map shows yet. The chart bars can be reached with the keyboard, and the panel next to the map lists the numbers in text. We plan to improve both soon.</p>
+
+    <p id="contact" hidden></p>
+
+    <p><a href="index.html" class="back">← Back to the map</a></p>
+  </main>
+  <script type="module" src="js/about.js"></script>
+</body>
+</html>
