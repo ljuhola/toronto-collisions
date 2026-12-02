@@ -23,6 +23,9 @@ test('About page: sources and licences, caveats, privacy table, accessibility; e
   await expect(page.locator('main')).toContainText('Ontario Open Government Licence');
   await expect(page.locator('#data ~ ul').first()).toContainText('Open Government Licence – Toronto');
   await expect(page.locator('.note').first()).toContainText('not affiliated with, or endorsed by, the City of Toronto');
+  await expect(page.locator('.note').nth(1)).toContainText('errors are still possible, either in the police and City source data or in how this site processes it');   // the no-guarantee note, right under the "not official" note
+  await expect(page.locator('.note').nth(1)).toContainText('provided as is, without any warranty');
+  await expect(page.locator('.note').nth(1)).toContainText('For official figures, see the City of Toronto and Toronto Police Service');
   await expect(page.locator('#caveats ~ ul').first()).toContainText('Almost every collision in the police data is located at an intersection (about 97% in 2025), so a collision shown at an intersection may have happened nearby, for example mid-block.');
   await expect(page.locator('main')).toContainText('400-series highways and the QEW');
   await expect(page.locator('main')).toContainText('Elevated roads on a route');
