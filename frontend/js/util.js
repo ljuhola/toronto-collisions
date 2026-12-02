@@ -26,3 +26,6 @@ export const COUNT_RAMP = ['#ffffb2', '#fecc5c', '#fd8d3c', '#f03b20', '#bd0026'
 /** Wording for the pointer in use: "Tap" on a touch screen (no hover), "Click" otherwise. Called when text is built, so it follows the device. */
 export const hasHover = () => typeof matchMedia === 'function' && matchMedia('(hover: hover)').matches;
 export const tapOrClick = () => (hasHover() ? 'Click' : 'Tap');
+
+/** The note under the road-user rows of every panel (intersection, street, route): one wording. */
+export const ROAD_USER_NOTE = 'Each row counts collisions where at least one road user of that type was involved, not the number of vehicles or people, so the rows can add up to more than the total.';

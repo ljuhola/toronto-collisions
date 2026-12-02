@@ -1,5 +1,5 @@
 // Intersection detail panel: counts by severity and road user, hour of day, and city-wide ranks, all following the sidebar filters.
-import { escapeHtml, fmtInt, fmtPct, SEV_COLOR, SEV_COUNT_LABEL, USER_LABEL } from './util.js';
+import { escapeHtml, fmtInt, fmtPct, SEV_COLOR, SEV_COUNT_LABEL, USER_LABEL, ROAD_USER_NOTE } from './util.js';
 import { SEVERITIES, USERS } from './binning.js';
 import { hourChart } from './panel.js';
 import { describeRank, RANK_METRICS } from './rank.js';
@@ -91,7 +91,7 @@ export function renderIntersection(el, { city, names, id, doc, hasBin, filters, 
     <p class="muted small">Ranks compare each intersection with every other in the city under the same filter. Ties share the best position; 1st is the highest count.</p>${userFilterNote}
     <h3>Severity</h3><ul class="rows">${sevRows}</ul>
     <h3>Road users involved</h3><ul class="rows">${userRows}${unknown}</ul>
-    <p class="muted small">A collision can involve several road users, so these rows can add up to more than the total.</p>
+    <p class="muted small">${ROAD_USER_NOTE}</p>
     <h3>Hour of day</h3>${hourChart(d.hours)}
     ${caveat}`;
 }

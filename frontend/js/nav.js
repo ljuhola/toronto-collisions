@@ -27,7 +27,7 @@ export function mountNav(h) {
 
   // the search field and the Route button, together: the first thing in the side panel on wide screens, floating over the top of the map on phones
   const block = document.createElement('div');
-  block.id = 'nav2-search';
+  block.id = 'nav2-search'; block.setAttribute('role', 'search'); block.setAttribute('aria-label', 'Search streets and intersections');
   block.append($('corridor-picker'), $('route-btn'));
   const phone = window.matchMedia('(max-width: 800px)');
   // "← All streets" in the street views: the top of the sheet on phones, the top of the side panel (under the search) on wide screens

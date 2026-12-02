@@ -65,8 +65,8 @@ export function syncTop(el, ctx) {
   el.querySelector('#top-cap').textContent = `Intersections ranked by ${sl}, ${period}, with the current year and road-user filters. The severity buttons choose what is counted: Total is the sum of the selected severities and the list is sorted by it. Every number is a count of collisions. More collisions is not the same as more danger: busier places have more collisions.`;
   el.querySelector('#top-caption').textContent = `Collisions by severity at intersections, ranked by ${sl}, ${period}`;
   for (const b of el.querySelectorAll('.top-sortchip')) b.setAttribute('aria-pressed', String(sevs.includes(b.dataset.sev)));
-  const dirBtn = el.querySelector('#top-dir'); dirBtn.textContent = top.dir === 'asc' ? 'Smallest first ▲' : 'Largest first ▼';
-  dirBtn.setAttribute('aria-label', `Reverse the order (now ${top.dir === 'asc' ? 'smallest' : 'largest'} first)`);
+  const dirBtn = el.querySelector('#top-dir'); dirBtn.innerHTML = top.dir === 'asc' ? 'Smallest first <span aria-hidden="true">▲</span>' : 'Largest first <span aria-hidden="true">▼</span>';   // static text; the arrow is decoration
+  dirBtn.setAttribute('aria-label', `${top.dir === 'asc' ? 'Smallest' : 'Largest'} first: reverse the order`);   // starts with the visible text
   const hint = el.querySelector('#top-sorthint'); hint.hidden = !top.hint; hint.textContent = top.hint ?? '';
   el.querySelector('#top-sortnote').hidden = true;
   const tableEl = el.querySelector('table.top');
@@ -79,7 +79,7 @@ export function syncTop(el, ctx) {
     th.querySelector('button').title = on(c) ? '' : `${c.long}: not in Total (not selected)`;
   }
   const totalBtn = el.querySelector('th.c-total button'); totalBtn.firstChild.textContent = all ? 'Total' : 'Selected total';
-  totalBtn.setAttribute('aria-label', all ? 'Total collisions' : 'Total of the selected severities');
+  totalBtn.setAttribute('aria-label', all ? 'Total collisions' : 'Selected total: the sum of the selected severities');   // starts with the visible text
   const pvh = el.querySelector('thead th.pv'); pvh.setAttribute('aria-sort', top.dir === 'asc' ? 'ascending' : 'descending');
   pvh.querySelector('.pvl').textContent = `${label}${ARROW(top.dir)}`;
   const status = el.querySelector('#top-status'), body = el.querySelector('#top-body'), lotNote = el.querySelector('#top-lotnote');

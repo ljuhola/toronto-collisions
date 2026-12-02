@@ -593,8 +593,11 @@ function flyToIntersection(id) {
 function openFromList(id) {
   if (nodeIndex(cityData.city, id) < 0) return;
   flyToIntersection(id);
+  if (location.hash !== `#intersection/${id}`) history.pushState(null, '', `${location.pathname}${location.search}#intersection/${id}`);   // the shareable address, as for a search result; Back returns to #top
+  focusPanelHeading = true;                                                     // the keyboard follows the visitor into the panel
   update({ selectedIx: id, top: { ...state.top, fromList: true, scroll: sideScroller().scrollTop } });
 }
+let focusPanelHeading = false;
 
 // ---- intersection search (the main search box) and #intersection/<id>
 // Every intersection with a collision in ANY built year (city/intersections.json: id, name, position) is searchable; the results sort by the collisions of the SELECTED
@@ -705,6 +708,10 @@ async function renderSide() {
   renderIntersection(el, { city: cityFile, names, id, doc: city ? null : state.doc, hasBin, filters: state.filters, error, toList: rankingOn && city && state.top.open,
     fallbackName: allIx?.pos.has(id) ? allIx.names[allIx.pos.get(id)] : null,
     rates: ratesOn ? { on: state.rates, status: state.trafficStatus, error: trafficError, data: trafficData } : null });
+  if (focusPanelHeading) {                                                       // opened from the Top list by keyboard or mouse: move focus to the panel's heading (the list row it came from is gone)
+    focusPanelHeading = false;
+    const h = el.querySelector('h2'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); }
+  }
 }
 
 function fit(animate = true) {
@@ -812,7 +819,7 @@ async function main() {
   subscribe((patch) => {
     render();
     if ('selectedIx' in patch && /^#\/?intersection\//.test(location.hash) && state.view === 'city') {   // the shareable address follows the panel: another intersection, or closed
-      history.replaceState(history.state, '', `${location.pathname}${location.search}${state.selectedIx == null ? '#city' : `#intersection/${state.selectedIx}`}`);
+      history.replaceState(history.state, '', `${location.pathname}${location.search}${state.selectedIx != null ? `#intersection/${state.selectedIx}` : state.top.open ? '#top' : '#city'}`);   // closed: back to the list's address when the list is open
     }
     if ('view' in patch || 'top' in patch || 'streets' in patch || 'selectedIx' in patch) syncPosUrl();
     // the city map is always flat and north-up, even after a 3D corridor view
