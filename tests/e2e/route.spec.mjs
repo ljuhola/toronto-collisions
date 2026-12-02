@@ -244,6 +244,16 @@ test('a route along the Gardiner Expressway: the elevated stretch is dashed, hat
   await expect(page.locator('#detail .note')).toContainText('has no data');
 });
 
+test('the route panel carries the same road-user note as the intersection and street panels', async ({ page }) => {
+  await mockServices(page); await boot(page, '#city');
+  await page.goto('/index.html#route/-79.38565,43.67078;-79.3765,43.6447/car');
+  await page.reload();
+  await page.waitForFunction(() => document.body.dataset.ready === '1');
+  await ready(page);
+  await page.locator('#chart-wrap svg [aria-label*="collision"]').first().click({ force: true });      // select a segment: its breakdown (with the road-user rows) fills the panel
+  await expect(page.locator('#detail')).toContainText('Each row counts collisions where at least one road user of that type was involved, not the number of vehicles or people, so the rows can add up to more than the total.');
+});
+
 test('a shared route link opens the route; points outside Toronto in a link are ignored', async ({ page }) => {
   const st = await mockServices(page); await boot(page, '#city');
   await page.goto('/index.html#route/-79.38565,43.67078;-79.3765,43.6447/car');

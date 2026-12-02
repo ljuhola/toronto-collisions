@@ -1,5 +1,5 @@
 // Detail panel + footer.
-import { escapeHtml, fmtInt, fmtM, fmtPct, SEV_COLOR, SEV_COUNT_LABEL, USER_LABEL } from './util.js';
+import { escapeHtml, fmtInt, fmtM, fmtPct, SEV_COLOR, SEV_COUNT_LABEL, USER_LABEL, ROAD_USER_NOTE } from './util.js';
 import { SEVERITIES, USERS } from './binning.js';
 import { docPeriod, avgSuffix, labelSelection } from './yearsel.js';
 
@@ -41,7 +41,7 @@ export function renderDetail(el, { doc, bin, wholeStreet = false }) {
     <p class="big"><b>${fmtInt(bin.count)}</b> collision${bin.count === 1 ? '' : 's'} <span class="muted">in ${escapeHtml(docPeriod(doc).label)}, with current filters${avgSuffix(bin.count, docPeriod(doc).n)}</span></p>
     <h3>Severity</h3><ul class="rows">${sevRows}</ul>
     <h3>Road users involved</h3><ul class="rows">${userRows}${unknown}</ul>
-    <p class="muted small">A collision can involve several road users, so these rows can add up to more than the total.</p>
+    <p class="muted small">${ROAD_USER_NOTE}</p>
     <h3>Hour of day</h3>${hourChart(hours)}
     <h3>Intersections in this segment</h3>${ixList}`;
 }
@@ -73,7 +73,7 @@ export function renderStreetSummary(el, { doc, bins, filters }) {
     ${none}${userFilterNote}
     <h3>Severity</h3><ul class="rows">${sevRows}</ul>
     <h3>Road users involved</h3><ul class="rows">${userRows}${unknown}</ul>
-    <p class="muted small">A collision can involve several road users, so these rows can add up to more than the total.</p>
+    <p class="muted small">${ROAD_USER_NOTE}</p>
     <h3>Hour of day</h3>${hourChart(hours)}
     <p class="muted small">Whole street, ${escapeHtml(year)}: every collision located within 25 m of the street’s line, following the filters. Select a bar in the chart or a circle on the map to see one segment or intersection.</p>`;
 }

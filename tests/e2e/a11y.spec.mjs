@@ -98,3 +98,13 @@ test('About page: the "On this page" links are at least 24 px tall', async ({ pa
   expect(hs.length).toBeGreaterThan(3);
   for (const h of hs) expect(h).toBeGreaterThanOrEqual(24);
 });
+
+const NOTE = 'Each row counts collisions where at least one road user of that type was involved, not the number of vehicles or people, so the rows can add up to more than the total.';
+for (const [name, hash] of [['street totals', '#street/yonge'], ['intersection panel', '#intersection/13468970']]) {
+  test(`the road-user note reads the same in the ${name}, and the old wording is gone`, async ({ page }) => {
+    await page.goto(`/index.html${hash}`);
+    await page.waitForFunction(() => document.body.dataset.cityReady === '1' || document.body.dataset.ready === '1');
+    await expect(page.locator('#detail')).toContainText(NOTE);
+    await expect(page.locator('#detail')).not.toContainText('A collision can involve several road users');
+  });
+}
