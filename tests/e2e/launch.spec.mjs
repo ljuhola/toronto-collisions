@@ -32,9 +32,10 @@ test('About page: sources and licences, caveats, privacy table, accessibility; e
   await expect(page.locator('h2', { hasText: 'Coming soon' })).toHaveCount(0);                                          // no roadmap on the page
   for (const a of await page.locator('a[target="_blank"]').all()) expect(await a.getAttribute('rel'), await a.getAttribute('href')).toBe('noopener noreferrer');
   expect(await page.locator('a[target="_blank"]').count()).toBeGreaterThan(6);
-  expect(await page.locator('script').evaluateAll((a) => a.map((x) => x.getAttribute('src')))).toEqual(['js/analytics.js', '/_vercel/insights/script.js', 'js/about.js']);   // same-origin only: the analytics queue file, Vercel's script (served by our own host), the optional contact line
-  await expect(page.locator('#contact')).toBeHidden();                                                                  // CONTACT_EMAIL is empty by default: no contact line at all
-  expect(await page.locator('main a[href^="mailto:"]').count()).toBe(0);
+  expect(await page.locator('script').evaluateAll((a) => a.map((x) => x.getAttribute('src')))).toEqual(['js/analytics.js', '/_vercel/insights/script.js', 'js/about.js']);   // same-origin only: the analytics queue file, Vercel's script (served by our own host), the optional contact section
+  await expect(page.locator('#contact-h')).toHaveText('Contact');                                                       // its own section, after Accessibility
+  await expect(page.locator('#contact')).toHaveText('Questions or corrections? Write to torontocollisions(a)outlook.com.');   // the one contact line: the site address
+  expect(await page.locator('main a[href^="mailto:"]').count()).toBe(0);                                              // plain text, no mailto link
   const rel = page.locator('main p', { hasText: 'Vision Zero Mapping Tool' });                                                          // the City's own map, neutral wording, safe link
   await expect(rel).toHaveText('The City of Toronto publishes its own map of fatal and serious-injury collisions, the Vision Zero Mapping Tool. This map is an independent project and is not affiliated with it.');
   const link = rel.locator('a');
