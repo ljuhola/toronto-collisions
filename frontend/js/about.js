@@ -1,11 +1,10 @@
-// About page: the optional contact line. Shown only when CONTACT_EMAIL (js/config.js) holds an address; otherwise the page has no contact line at all.
+// About page: the optional "Contact" section. Shown only when CONTACT_EMAIL (js/config.js) holds an address; otherwise the page has no contact section at all.
+// The address is plain text, written with "(a)" instead of "@" so that harvesters do not find it; there is no mailto link.
 import { contactEmail } from './config.js';
 
 const email = contactEmail();
 const el = document.getElementById('contact');
 if (el && email) {
-  const a = document.createElement('a');
-  a.href = `mailto:${email}`; a.textContent = email;                    // textContent and an attribute: never innerHTML: escape or set as text
-  el.append('Contact: ', a);
-  el.hidden = false;
+  el.textContent = `Questions or corrections? Write to ${email}.`;           // textContent: never innerHTML
+  document.getElementById('contact-section').hidden = false;
 }

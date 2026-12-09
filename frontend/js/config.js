@@ -78,10 +78,10 @@ export function navV2Enabled(search = '') {
   return v === 'off' ? false : (v === '2' || v === 'on') ? true : NAV_V2;
 }
 
-/** Optional contact email for the About page. Empty = no contact line at all (the default). Set it to an address to show "Contact: <address>" there; no other personal links are offered. */
-export const CONTACT_EMAIL = '';
-/** The address to show, or null when none is set or it does not look like an email address (so a typo never produces a broken mailto link). */
+/** Contact email for the About page. Written with "(a)" instead of "@" so spam harvesters that read the page or the source do not find a real address; the About page shows it as plain text, with no mailto link. Empty = no contact section at all. */
+export const CONTACT_EMAIL = 'torontocollisions(a)outlook.com';
+/** The address to show (as written, "(a)" or "@"), or null when none is set or it does not look like an email address. */
 export function contactEmail(value = CONTACT_EMAIL) {
   const v = String(value ?? '').trim();
-  return /^[^\s@<>"']+@[^\s@<>"']+\.[^\s@<>"']+$/.test(v) ? v : null;
+  return /^[^\s@<>"'()]+(\(a\)|@)[^\s@<>"'()]+\.[^\s@<>"'()]+$/.test(v) ? v : null;
 }

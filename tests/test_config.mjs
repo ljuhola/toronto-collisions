@@ -31,9 +31,10 @@ test('the not-comparable years carry a note; 2023 onwards does not', () => {
   assert.ok(YEAR_NOTES.every((n) => n.from <= n.to));
 });
 
-test('the contact email is empty by default (no contact line); only something that looks like an address is shown', () => {
-  assert.equal(CONTACT_EMAIL, '');
-  assert.equal(contactEmail(), null);
-  for (const bad of ['', '  ', null, undefined, 'someone', 'a@b', 'a b@c.d', '<a@b.c>', 'a@b.c"onmouseover=x']) assert.equal(contactEmail(bad), null, String(bad));
+test('the contact email is the site address; only something that looks like an address is shown', () => {
+  assert.match(CONTACT_EMAIL, /^torontocollisions\(a\)outlook\.com$/);                  // written with (a): no real address in the source
+  assert.equal(contactEmail(), CONTACT_EMAIL);
+  assert.equal(contactEmail('hello(a)example.org'), 'hello(a)example.org');
+  for (const bad of ['', '  ', null, 'someone', 'a@b', 'a b@c.d', '<a@b.c>', 'a@b.c"onmouseover=x', 'a(b)c@d.e', 'a(a)b']) assert.equal(contactEmail(bad), null, String(bad));
   assert.equal(contactEmail(' hello@example.org '), 'hello@example.org');
 });
